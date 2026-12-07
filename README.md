@@ -11,6 +11,15 @@ Lo que detecta, entre otras cosas:
 - Arranques vacíos (`Aquí está la clave`, `Seamos claros`) y restos de chatbot (`Espero que te sirva`).
 - Flechas, palabras infladas (`crucial`, `potenciar`, `ecosistema`) y énfasis repetido.
 
+## Instalación
+
+Un solo archivo y nada que instalar: solo usa la librería estándar de Python 3.
+
+```bash
+git clone https://github.com/SantiagoAgudelo369/lint-voz-es
+cd lint-voz-es
+```
+
 ## Uso
 
 ```bash
@@ -34,6 +43,8 @@ for h in revisar(texto, modo="publicar"):
     print(h["linea"], h["que"], h["sugerencia"])
 ```
 
-Solo usa la librería estándar de Python 3.
+## Licencia
+
+MIT (archivo LICENSE).
 
 *English: a linter for Spanish text that flags the patterns that give away AI-written prose (em dashes, "not X but Y" contrasts, consultant jargon, closing morals, chatbot leftovers).*
